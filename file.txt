@@ -1,2 +1,3 @@
 Elso verzio
 Feature1 valtozas
+Feature2 valtozas
